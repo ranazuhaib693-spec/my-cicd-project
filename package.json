@@ -1,0 +1,17 @@
+
+{
+  "name": "my-node-app",
+  "version": "1.0.0",
+  "description": "My first Node.js Docker application",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [
+    "docker",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
